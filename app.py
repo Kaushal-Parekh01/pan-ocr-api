@@ -130,17 +130,10 @@ init_database()
 
 print("Loading EasyOCR...")
 
-reader = None
-
-def get_reader():
-    global reader
-
-    if reader is None:
-        print("Loading EasyOCR...")
-        reader = easyocr.Reader(['en'], gpu=False)
-        print("EasyOCR loaded successfully.")
-
-    return reader
+reader = easyocr.Reader(
+    ["en"],
+    gpu=False
+)
 
 print("EasyOCR Loaded")
 
