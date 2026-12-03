@@ -572,19 +572,19 @@ async def process_pan_image(file):
 
 @app.get("/test-ocr")
 def test_ocr():
-    try:
-        reader = get_reader()
+    # try:
+    reader = get_reader()
 
-        return {
-            "status": "success",
-            "message": "EasyOCR loaded successfully"
-        }
+    return {
+        "status": "success",
+        "message": "EasyOCR loaded successfully"
+    }
 
-    except Exception as e:
-        return {
-            "status": "error",
-            "error": str(e)
-        }
+    # except Exception as e:
+    #     return {
+    #         "status": "error",
+    #         "error": str(e)
+    #     }
 
 @app.post("/extract-pan")
 async def extract_pan(
