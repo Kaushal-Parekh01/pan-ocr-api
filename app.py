@@ -570,6 +570,10 @@ async def process_pan_image(file):
 # EXTRACT PAN
 # =========================
 
+@app.get("/test")
+def test():
+    return {"status": "working"}
+
 @app.post("/extract-pan")
 async def extract_pan(
     files: List[UploadFile] = File(...)
